@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    background: #2c1c46;
+    padding: 20px;
+}
+
+form {
+    background: #659c7a;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 300px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+select,
+button {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    background: #6f42c1;
+    color: white;
+    border: none;
+}

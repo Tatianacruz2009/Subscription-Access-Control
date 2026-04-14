@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Subscription access control</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<form>
+  <h2>Suscripción</h2>
+  <select id="paid">
+    <option value="false">No pagado</option>
+    <option value="true">Pagado</option>
+  </select>
+  <select id="plan">
+    <option value="basic">Básico</option>
+    <option value="premium">Premium</option>
+  </select>
+  <button onclick="accessControl()">Ver acceso</button>
+  <p id="result"></p>
+</form>
+
+<script src="js/index.js"></script>
+
+</body>
+</html>
